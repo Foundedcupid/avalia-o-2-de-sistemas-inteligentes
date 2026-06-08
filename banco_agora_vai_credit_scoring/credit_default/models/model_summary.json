@@ -1,0 +1,5 @@
+{
+  "model_name": "Logistic Regression",
+  "roc_auc": 0.65686,
+  "avg_precision": 0.32814
+}
